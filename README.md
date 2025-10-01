@@ -1,2 +1,2 @@
-# laxata.github.io
+# laxat.github.io
 for my love
